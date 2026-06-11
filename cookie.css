@@ -1,0 +1,77 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: aliceblue;
+  font-family: sans-serif;
+}
+
+.cookie-popup {
+  background: #1a1a1a;
+  width: 300px;
+  padding: 1.5rem;
+  border-radius: 10px;
+  position: relative;
+  top: 550px;
+  left: 940px;
+  color: #fff;
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.cookie-icon img {
+  transform: rotate(260deg);
+  width: 100px;
+  position: absolute;
+  top: 20px;
+  left: 0;
+}
+
+.close-btn {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  background: transparent;
+  border: none;
+  color: #fff;
+  font-size: 2rem;
+  cursor: pointer;
+}
+
+.close-btn:hover {
+  transform: scale(1.1);
+  transition: 0.5s ease-in-out;
+}
+
+.close-btn:active {
+  transform: scale(1.1);
+  transition: 0.5s ease;
+}
+
+p {
+  margin-top: 3rem;
+  font-size: 1.4rem;
+}
+
+.accept-btn {
+  background: #fff;
+  font-weight: bold;
+  font-family: Arial, sans-serif;
+  width: 100%;
+  padding: 15px 20px;
+  border-radius: 10px;
+  border: none;
+  cursor: pointer;
+  transition:
+    background 0.3s ease,
+    transform 0.3s ease;
+}
+
+.accept-btn:hover {
+  background: #fffeff;
+  transform: scale(1.1);
+}
